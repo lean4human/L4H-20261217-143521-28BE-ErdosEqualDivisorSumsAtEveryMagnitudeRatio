@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-143521-28BE-ErdosEqualDivisorSumsAtEveryMagnitudeRatio",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "215e91f161593c4b6a922b57a7612b7976d82d4fce4e03db890255f711f40b16",
+      "source": {
+        "revision": "875da7a2758329cbb780c85b83bac439c78c150d",
+        "path": "README.md",
+        "sha256": "2f65c5430f1093dfc72d221a6cd36b6a0f27f2ba1954072becf9156bcddf16d1",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 172 (PDF p. 2), the second of the three problems near the end of the page.",
+        "prior_credit": "Erdős stated the full limit question in 1959 and reported an affirmative answer for the limit one. Schinzel and Sierpiński derived the arbitrarily large ratio conclusion under C2.1 in 1958. Erdős returned to the finite-limit question in 1974."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $t$, let $\\sigma(t)$ denote the sum of all its positive divisors,\n$$\n\\sigma(t)=\\sum_{\\substack{d\\mid t\\\\d\\ge 1}} d.\n$$\n\nSeek two sequences of positive integers $(n_k)$ and $(m_k)$ such that $n_k\\ne m_k$ and $\\sigma(n_k)=\\sigma(m_k)$ for every $k$, with the ordered pairs $(n_k,m_k)$ pairwise distinct.\n\nDo such sequences exist for every real number $c\\ge 1$ with $\\lim_{k\\to\\infty}\\frac{m_k}{n_k}=c$, and also for the case $\\lim_{k\\to\\infty}\\frac{m_k}{n_k}=+\\infty$?",
+          "title": "Can equal divisor sums occur at every limiting input ratio from one to infinity?",
+          "value": "The formal statement specifies the entire range in Erdős’s question, including the endpoint at one and a separate requirement that the ratio tend to positive infinity."
+        },
+        "zh": {
+          "statement": "对正整数 $t$，令 $\\sigma(t)$ 表示 $t$ 的所有正因数之和，即\n$$\n\\sigma(t)=\\sum_{\\substack{d\\mid t\\\\d\\ge 1}} d.\n$$\n\n考虑两个正整数序列 $(n_k)$ 和 $(m_k)$，要求每个 $k$ 都满足 $n_k\\ne m_k$ 和 $\\sigma(n_k)=\\sigma(m_k)$，并且有序对 $(n_k,m_k)$ 两两不同。\n\n对每个实数 $c\\ge 1$，能否找到这样的序列使 $\\lim_{k\\to\\infty}\\frac{m_k}{n_k}=c$，并且也能找到这样的序列使 $\\lim_{k\\to\\infty}\\frac{m_k}{n_k}=+\\infty$？",
+          "title": "因子和相等的整数对能否实现从一到无穷的每个比值极限？",
+          "value": "该形式化命题保留埃尔德什所问的完整范围，包括比值趋于一的端点，以及比值趋于正无穷的单独条件。"
+        }
+      }
+    }
+  }
 }
